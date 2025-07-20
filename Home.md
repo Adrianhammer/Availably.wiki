@@ -10,6 +10,11 @@ Use the links below to navigate our collaboration guidelines and processes.
 - [Code Review Guidelines](Code-Review-Guidelines)
 - [Continuous Integration (CI)](Continuous-Integration)
 
+## Architecture 🏗️
+- [Current Architecture](Current-Architecture)
+- [Future Architecture](Future-Architecture)
+
+
 ## Templates 📖
 - [Bug Report](Bug-Report)
 - [Feature Request](Feature-Request)
