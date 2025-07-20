@@ -10,6 +10,7 @@ Use the links below to navigate our collaboration guidelines and processes.
 - [Code Review Guidelines](Code-Review-Guidelines)
 - [Continuous Integration (CI)](Continuous-Integration)
 - [Database Schema & Purpose](Database-Schema-&-Purpose)
+- [Secret Management](Secret Management)
 
 ## Architecture 🏗️
 - [Current Architecture](Current-Architecture)
