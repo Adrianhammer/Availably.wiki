@@ -9,4 +9,9 @@ Use the links below to navigate our collaboration guidelines and processes.
 - [Project Board (Kanban)](Project-Board)
 - [Code Review Guidelines](Code-Review-Guidelines)
 - [Continuous Integration (CI)](Continuous-Integration)
+
+## Templates 📖
+- [Bug Report](Bug Report)
+- [Feature Request] (Feature Request)
+
 _Last updated: 2025-07-20_
