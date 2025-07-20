@@ -9,6 +9,4 @@ Use the links below to navigate our collaboration guidelines and processes.
 - [Project Board (Kanban)](Project-Board)
 - [Code Review Guidelines](Code-Review-Guidelines)
 - [Continuous Integration (CI)](Continuous-Integration)
-- [Communication & Meetings](Communication-and-Meetings)
-
 _Last updated: 2025-07-20_
