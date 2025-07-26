@@ -29,22 +29,22 @@ Our database will:
 
 ## 2. Core Tables
 
-### 2.1 sessions
+### 2.1 groups
 Columns  
-- `id` (UUID, PK) – Unique session identifier  
+- `id` (UUID, PK) – Unique group identifier  
 - `name` (TEXT) – Human-readable label (e.g. “Weekend Hike”)  
-- `created_at` (TIMESTAMPTZ) – When the session was created  
-- _Optional_: `expires_at` (TIMESTAMPTZ) – Auto-archive old sessions  
+- `created_at` (TIMESTAMPTZ) – When the group was created  
+- _Optional_: `expires_at` (TIMESTAMPTZ) – Auto-archive old groups  
 
 **Purpose**  
-Represents one availability coordination event. Hosts create a session row and share its `id`.
+Represents one availability coordination event. Hosts create a group row and share its `id`.
 
 ---
 
 ### 2.2 participants
 Columns  
 - `id` (UUID, PK) – Unique participant record  
-- `session_id` (UUID, FK→sessions.id) – Which session they belong to  
+- `group_id` (UUID, FK→groups.id) – Which group they belong to  
 - `link_token` (TEXT, UNIQUE) – Unguessable string for join-by-link access  
 - _Optional_: `display_name` (TEXT) – E.g. “Alice”  
 
@@ -66,7 +66,7 @@ Records one availability choice per participant per date. Composite primary key 
 
 ## 3. Example Data Flow
 
-1. **Create Session** → insert a row into `sessions`.  
+1. **Create Group** → insert a row into `groups`.  
 2. **Generate Links** → insert rows into `participants` with `link_token`.  
 3. **Register Participant** → lookup by `link_token`.  
 4. **Toggle Availability** → upsert row in `availabilities`.  
