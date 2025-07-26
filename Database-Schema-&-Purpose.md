@@ -37,7 +37,7 @@ Columns
 - _Optional_: `expires_at` (TIMESTAMPTZ) – Auto-archive old groups  
 
 **Purpose**  
-Represents one availability coordination event. Hosts create a group row and share its `id`.
+Represents one availability group. Hosts create a group row and share its `id`.
 
 ---
 
